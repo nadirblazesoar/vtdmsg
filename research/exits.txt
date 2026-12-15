@@ -1,0 +1,22 @@
+1259 live-rule signals over 56 days, Rs300,000 per trade, cost 0.0955% + slippage
+
+  rule                          n        net      avg   win%      t       09       10       11       12   ex-top5  survives
+  hold to close (v3 now)     1259   -267,442     -212  36.5%  -2.19 -190,147 -141,972   41,572   23,106  -348,211  -
+  trail 1.5xATR              1259   -853,007     -678  31.2% -10.20 -210,839 -285,491 -311,699  -44,978  -912,113  -   (-585,564 vs hold)
+  trail 2.5xATR              1259   -157,155     -125  37.2%  -1.23  -86,639 -155,387   66,287   18,585  -265,547  -   (+110,287 vs hold)
+  trail 3.5xATR              1259   -113,131      -90  37.2%  -0.88  -76,267 -133,688   73,718   23,106  -206,849  -   (+154,311 vs hold)
+  exit on close < VWAP       1259   -159,608     -127  36.5%  -1.29 -125,499 -158,268  101,963   22,196  -240,521  -   (+107,834 vs hold)
+  exit on RSI < 50           1259   -260,937     -207  36.7%  -2.13 -190,147 -141,972   48,077   23,106  -341,706  -   (+6,505 vs hold)
+  exit if NIFTY -0.5%        1259   -279,553     -222  36.5%  -2.38 -168,635 -144,694   19,073   14,703  -358,028  -   (-12,111 vs hold)
+  half at +1R                1259   -342,439     -272  41.3%  -3.78 -164,968 -128,713  -40,761   -7,998  -387,396  -   (-74,997 vs hold)
+  square off 14:30           1259   -300,274     -239  37.3%  -2.55 -122,305 -170,617   -4,456   -2,896  -381,473  -   (-32,832 vs hold)
+
+====================================================================================================
+  HOW TO READ THIS
+====================================================================================================
+  Every rule sees the SAME entries, so a difference is the exit and nothing
+  else. A rule only earns a place in the bot if it beats 'hold' AND is
+  positive in every month AND survives losing its best five trades - the
+  test every exit device in the threshold sweep failed. Same 59 days as
+  everything else, no holdout: a survivor here is a walk-forward candidate,
+  not a rule to switch on.

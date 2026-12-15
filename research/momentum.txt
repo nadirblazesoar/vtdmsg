@@ -1,0 +1,75 @@
+188,550 bars, 210 names, 60 days
+entry = NEXT bar's open (tradeable). cost = 0.0955% round trip
+
+======================================================================================
+  1. THE TWO CONDITIONS, ENTERED AT A PRICE YOU COULD ACTUALLY GET
+======================================================================================
+                                      n      gross        net    win%        t
+  -- momentum: long, stretched ABOVE vwap, RSI>=60 --
+  momentum +30 min                7,143    +0.015%    -0.081%    48.0%    +1.67  
+  momentum +1 hour                7,143    +0.015%    -0.080%    47.9%    +1.38  
+  momentum +2 hours               6,452    +0.024%    -0.071%    48.2%    +1.60  
+  momentum to close               7,143    +0.135%    +0.039%    52.6%    +7.90  
+  -- reversion: long, stretched BELOW vwap, RSI<=40 (what we trade) --
+  reversion +30 min               9,571    -0.060%    -0.155%    42.3%   -10.39  
+  reversion +1 hour               9,571    -0.075%    -0.171%    43.5%   -10.40  
+  reversion +2 hours              8,319    -0.128%    -0.223%    42.5%   -12.60  
+  reversion to close              9,571    -0.031%    -0.126%    48.8%    -2.57  
+  -- baseline: every bar --
+  all bars +2 hours             174,994    -0.046%    -0.142%    45.2%   -23.25  
+  all bars to close             188,550    +0.023%    -0.073%    48.8%    +8.78  
+
+======================================================================================
+  2. DOES IT HOLD IN BOTH HALVES OF THE SAMPLE?
+======================================================================================
+                                      n      gross        net    win%        t
+  momentum first half             2,616    -0.001%    -0.097%    46.9%    -0.05  
+  momentum second half            4,527    +0.213%    +0.118%    55.8%   +10.37  
+  reversion first half            4,867    -0.138%    -0.234%    43.9%    -9.00  
+  reversion second half           4,704    +0.080%    -0.016%    54.0%    +4.31  
+
+  split at 2026-10-22
+
+======================================================================================
+  3. MONTH BY MONTH (momentum, to close)
+======================================================================================
+                                      n      gross        net    win%        t
+  2026-09                         1,484    +0.000%    -0.095%    44.3%    +0.00  
+  2026-10                         2,314    +0.104%    +0.008%    53.7%    +3.64  
+  2026-11                         3,009    +0.222%    +0.126%    55.7%    +8.71  
+  2026-12                           336    +0.164%    +0.069%    53.3%    +2.26  
+
+======================================================================================
+  4. IS IT A FEW NAMES? (momentum, to close, names with n>=20)
+======================================================================================
+  160 names with >=20 signals
+  96 of them positive (60%)
+  median name mean  +0.128%
+  mean of the means +0.137%
+  best 5:  RELIANCE.NS +2.05%, POONAWALLA.NS +1.53%, HAVELLS.NS +1.48%, HINDCOPPER.NS +1.38%, FORTIS.NS +1.28%
+  worst 5: TATACHEM.NS -1.91%, NAUKRI.NS -0.92%, SUNDRMFAST.NS -0.91%, KEC.NS -0.84%, DELHIVERY.NS -0.81%
+
+                                      n      gross        net    win%        t
+  excluding the best 5 names      6,964    +0.099%    +0.004%    51.7%    +5.85  
+
+======================================================================================
+  5. CAN A STOP SURVIVE IT? (momentum, to close)
+======================================================================================
+  median adverse excursion before the close  -0.680%
+  median favourable excursion               +0.717%
+  median ATR                                 0.552%
+
+                                      n      gross        net    win%        t
+  with a 0.4% stop                7,143    +0.080%    -0.016%    28.7%    +7.17  
+  with a 0.6% stop                7,143    +0.095%    -0.000%    37.4%    +7.54  
+  with a 0.8% stop                7,143    +0.124%    +0.028%    43.7%    +8.84  
+  with a 1.2% stop                7,143    +0.138%    +0.043%    49.5%    +9.24  
+
+======================================================================================
+  6. WHAT THIS DOES AND DOES NOT ESTABLISH
+======================================================================================
+  59 days is the entire window yfinance serves at 15-minute
+  resolution, so there is no out-of-sample period to hold back. A
+  result that survives every check above is a hypothesis worth
+  testing forward in paper, not an edge that has been validated.
+  Entry at the next bar's open still assumes a fill at that open.

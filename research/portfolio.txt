@@ -1,0 +1,45 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+rule: dev>=0.8% above VWAP, RSI>=75, rvol>=4.0, 1.2% stop, hold to close
+caps: 3 concurrent, 5/day, 1/sector, risk 0.40% of Rs1,000,000
+
+============================================================================
+  ACCOUNT RESULT — the candidate rule run as a book
+============================================================================
+  trading days          60
+  trades                157  (2.6/day)
+  win rate              44.6%
+  profit factor         1.07
+  net P&L               Rs21,159   (+2.12%)
+  friction paid         Rs77,753
+  gross before costs    Rs98,912
+  avg trade             Rs+135   (+0.038R)
+  t-stat                +0.33   (>2 is the go-live bar)
+  max drawdown          Rs54,504  (5.45%)
+  median notional       Rs335,816
+
+  by exit:
+    square_off      98 trades  Rs   292,090  avg Rs  +2,981
+    stop            59 trades  Rs  -270,931  avg Rs  -4,592
+
+  by month:
+    2026-09     35 trades  Rs    19,944  (+1.99%)  avg +0.144R
+    2026-10     48 trades  Rs    -7,102  (-0.71%)  avg -0.034R
+    2026-11     66 trades  Rs    17,040  (+1.70%)  avg +0.071R
+    2026-12      8 trades  Rs    -8,722  (-0.87%)  avg -0.265R
+
+  concentration — how much of the P&L is the best few trades:
+    top 1   trades = Rs   17,117 of Rs21,159 total
+    top 3   trades = Rs   46,617 of Rs21,159 total
+    top 5   trades = Rs   70,436 of Rs21,159 total
+    top 10  trades = Rs  125,227 of Rs21,159 total
+    without the top 5: Rs-49,277 (-4.93%)
+
+============================================================================
+  HOW TO READ THIS
+============================================================================
+  The thresholds were picked after looking at these 59 days, entries
+  assume a fill at the open of a bar in a fast-moving stock, and the
+  concentration block above says how much of the result rests on a
+  handful of trades. If that line says most of it, the rule needs
+  those tails to survive - and tails are the first thing a live fill
+  takes away.
